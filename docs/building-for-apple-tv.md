@@ -1,5 +1,5 @@
 ---
-id: building-for-tv-devices
+id: building-for-apple-tv
 title: Building For TV Devices
 ---
 
